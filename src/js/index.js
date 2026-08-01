@@ -11,5 +11,4 @@ const markupProducts = createProductMarkup(products);
 
 productsContainer.innerHTML = markupProducts;
 
-
 console.log(products);
